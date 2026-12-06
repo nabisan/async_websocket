@@ -1,0 +1,7 @@
+{
+  "outdir": "/reports/servers",
+  "servers": [{"agent": "async_websocket", "url": "ws://host.docker.internal:9002"}],
+  "cases": ["*"],
+  "exclude-cases": [],
+  "exclude-agent-cases": {}
+}

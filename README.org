@@ -1,0 +1,17 @@
+#+OPTIONS: ^:nil
+
+async_websocket: RFC 6455 client and server over async_unix (ws://) and
+async_ssl (wss://). read() returns the next message without copying when
+it arrived in one frame; pings are answered inside read(). Every protocol
+violation closes with 1002, 1007 or 1009. No permessage-deflate.
+
+Architectures: x86_64, arm64. Linux and macOS.
+
+#+begin_src sh
+make check
+make bench
+make autobahn   # Autobahn testsuite, both roles (docker)
+make smoke      # JSON-RPC over wss to test.deribit.com
+#+end_src
+
+MIT, see LICENSE.
