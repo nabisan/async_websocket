@@ -5,7 +5,7 @@ async_ssl (wss://). read() returns the next message without copying when
 it arrived in one frame; pings are answered inside read(). Every protocol
 violation closes with 1002, 1007 or 1009. No permessage-deflate.
 
-Architectures: x86_64, arm64. Linux and macOS.
+Architectures: x86_64, arm64.
 
 #+begin_src sh
 make check
