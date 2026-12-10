@@ -1,14 +1,14 @@
 [package]
 name = "async_websocket"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
 repository = "https://github.com/nabisan/async_websocket"
 
 [dependencies]
-async_ssl = { git = "https://github.com/nabisan/async_ssl", tag = "v0.1.0" }
-async_unix = { git = "https://github.com/nabisan/async_unix", tag = "v0.2.0" }
+async_ssl = { git = "https://github.com/nabisan/async_ssl", tag = "v0.1.1" }
+async_unix = { git = "https://github.com/nabisan/async_unix", tag = "v0.3.1" }
 time_ns = { git = "https://github.com/nabisan/time_ns", tag = "v0.2.0" }
 
 [dev-dependencies]

@@ -1,3 +1,10 @@
+## Unreleased
+
+## Release v0.1.1
+
+- Depend on async_unix v0.3.1 and async_ssl v0.1.1. async_unix v0.3.1 bounds
+  an idle wait by the time left to the nearest alarm.
+
 ## Release v0.1.0
 
 - Initial release: client and server handshake, framing, fragmentation,
